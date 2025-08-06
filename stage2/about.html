@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="600" />
+    <meta name="description" content="html learning page" />
+    <meta name="keywords" content="html, css, js, learning" />
+    <meta name="author" content="Azizbek Qobulov" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        background-color: lightgray;
+        align-items: center;
+      }
+      img {
+        width: 200px;
+        border-radius: 40px;
+        float: left;
+        margin-right: 10px;
+        object-fit: cover;
+        object-position: center;
+        /* aspect-ratio: 16/9; */
+      }
+      .media {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 70px;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <title>Road to become a Frontend Developer</title>
+  <body>
+    <a href="../index.html">Main page</a> <br />
+
+    <h1 style="text-align: center">Music Learning</h1>
+    <audio id="myAudio" controls autoplay muted loop>
+      <source src="../audio/macarena.mp3" type="audio/mp3" />
+      <source src="../audio/macarena.ogg" type="audio/ogg" />
+      Why are you not listening to this music?
+    </audio>
+
+    <p><i>well done!</i></p>
+
+    <!-- Media Learning with div -->
+    <h1 style="text-align: center">Media Learning</h1>
+    <div class="media">
+      <video id="myVideo1" autoplay loop muted width="200">
+        <source src="../videos/akaza.mp4" type="video/mp4" />
+        Why are you not watching this video?
+      </video>
+
+      <video id="myVideo2" autoplay loop  width="200">
+        <source src="../videos/giyu.mp4" type="video/mp4" />
+        Why are you not watching this video?
+      </video>
+    </div>
+    <script>
+      setTimeout(function () {
+        document.getElementById("myVideo1").muted = true;
+        document.getElementById("myVideo2").muted = true;
+      }, 17000);
+    </script>
+    <p><mark>well done!</mark></p>
+
+    <h1 style="text-align: center">Image Learning</h1>
+    <img
+      src="../images/Triumph.jpg"
+      alt="A little girl giving a flower to knight on the war"
+    />
+    <p><big>well done!</big></p>
+
+    <h1 style="text-align: center">List Learning</h1>
+    <h4>Ordered List</h4>
+    <ol type="A">
+      <li>First item</li>
+      <li>Secont item</li>
+      <li>Third item</li>
+    </ol>
+
+    <h4>Unordered List</h4>
+    <ul type="square">
+      <li>First item</li>
+      <li>Second item</li>
+      <li>Third item</li>
+    </ul>
+
+    <h4>Description List</h4>
+    <dl>
+      <dt>HTML</dt>
+      <dd>HyperText Markup Language</dd>
+      <dt>CSS</dt>
+      <dd>Cascading Style Sheets</dd>
+      <dt>JS</dt>
+      <dd>JavaScript</dd>
+    </dl>
+
+    <h1>Table Learning</h1>
+    <h3>Store hours</h3>
+    <table bgcolor="lightgray" border="1" cellpadding="10">
+      <tr bgcolor="lightblue">
+        <th>Sunday</th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+      </tr>
+      <tr bgcolor="lightgreen" align="center">
+        <td>Closed</td>
+        <td>9:00am - 5:00pm</td>
+        <td>9:00am - 5:00pm</td>
+        <td>9:00am - 5:00pm</td>
+        <td>9:00am - 5:00pm</td>
+        <td>9:00am - 5:00pm</td>
+        <td>9:00am - 5:00pm</td>
+      </tr>
+    </table>
+    <br />
+
+    <h1 style="text-align: center">Iframe Learning</h1>
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube-nocookie.com/embed/njX2bu-_Vw4?si=9kwcun7HvoxS27hG&controls=0&autoplay=1&mute=1;start=19"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+    <p><strong>well done!</strong></p>
+
+    <h1 style="text-align: center">Button Learning</h1>
+
+    <img
+      id="myImage"
+      src="../images/Triumph.jpg"
+      alt="Initial image"
+      style="width: 200px; aspect-ratio: 1/1"
+    />
+    <br />
+
+    <button
+      onclick="doSomething()"
+      style="background-color: chocolate; color: aquamarine; border-radius: 5px"
+    >
+      Click for another image
+    </button>
+
+    <script>
+      // Rasmlar ro'yxati
+      const images = [
+        "../images/dora.jpg",
+        "../images/monaDiesel.jpg",
+        "../images/wallha.com.jpg",
+        "../images/Triumph.jpg",
+      ];
+
+      // Hozirgi rasmning indeksi
+      let currentIndex = 0;
+
+      function doSomething() {
+        currentIndex++;
+
+        // Agar oxirgi rasmga yetgan bo‘lsak, boshidan boshlaymiz
+        if (currentIndex >= images.length) {
+          currentIndex = 0;
+        }
+
+        document.getElementById("myImage").src = images[currentIndex];
+      }
+    </script>
+    <p><em>well done!</em></p>
+
+    <h1 style="text-align: center">Label Learning</h1>
+    <form>
+      <div>
+        <label for="myCheckbox">Name Changer</label>
+        <input
+          type="text"
+          id="myCheckbox"
+          name="myCheckbox"
+          placeholder="Your name"
+          style="margin: 10px"
+          required
+        />
+      </div>
+
+      <br />
+
+      <div>
+        <input type="reset" />
+      </div>
+      <br />
+      <div>
+        <input type="submit" value="Submit" />
+      </div>
+    </form>
+    <button
+      id="changeName"
+      onclick="changeName()"
+      style="background-color: yellow; width: 100px; margin-top: 10px"
+    >
+      Change
+    </button>
+    <script>
+      function changeName() {
+        const input = document.getElementById("myCheckbox");
+        const nameDisplay = document.getElementById("Name");
+
+        nameDisplay.innerHTML = input.value;
+        document.getElementById("myText").style.visibility = "visible";
+      }
+    </script>
+    <p id="myText" style="visibility: hidden">
+      Hello <span id="Name">Azizbek</span>!
+    </p>
+    <p><em>well done!</em></p>
+  </body>
+</html>
